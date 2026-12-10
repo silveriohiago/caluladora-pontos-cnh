@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import AdUnit from './AdUnit'
 
 const TYPES = [
   { id: 'leve', label: 'Leve', points: 3 },
@@ -106,6 +107,8 @@ export default function App() {
           </p>
         )}
       </section>
+
+      <AdUnit />
 
       <section className="card">
         <h2>Adicionar infração</h2>
