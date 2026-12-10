@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://silveriohiago.github.io/caluladora-pontos-cnh/sitemap.xml
